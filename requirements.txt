@@ -1,0 +1,9 @@
+selenium==4.25.0
+google-generativeai==0.8.3
+pyinstaller
+
+
+# AIzaSyD9OuoGy-fgcRwTuomWsWAWbE2zb-STF0A
+# AIzaSyCHm3xDVlJOluqRX6qmkhwOAyD9Ma11eII
+# AIzaSyCbrjQZuoRy_Xng77IDGJjuooNDUpiqFaM
+# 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
